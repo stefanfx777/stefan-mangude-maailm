@@ -3,71 +3,74 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#191825">
+  <meta name="description" content="Nelja lihtsa mängu tutvustused ja üks trips-traps-trulli näidispartii.">
   <title>Mängude maailm | Stefan Rütkinen</title>
-  <link rel="icon" href="assets/icon.png">
+  <link rel="icon" href="assets/rist.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <a class="skip" href="#sisu">Liigu sisu juurde</a>
-  <header class="top">
+  <header>
     <div class="wrap bar">
-      <a class="brand" href="index.html"><img src="assets/icon.png" width="32" height="32" alt=""> Mängude maailm</a>
+      <a class="brand" href="index.html"><img src="assets/rist.png" width="32" height="32" alt="">Mängude maailm</a>
       <nav aria-label="Peamenüü">
         <a aria-current="page" href="index.html">Avaleht</a>
-        <a href="space-invaders.html">Space Invaders</a>
+        <a href="trips-traps-trull.html">Trips-traps-trull</a>
       </nav>
     </div>
   </header>
   <main id="sisu">
     <section class="hero">
       <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <h1><span class="byline">Stefan Rütkinen</span>Mängude<br><em>maailm</em></h1>
-          <p>Neli arkaadiklassikut viivad sind pikslite ajastusse. Avasta, kuidas üks pall, paar nuppu või rivi tulnukaid terve mängu käima paneb.</p>
+        <div>
+          <h1><small>Stefan Rütkinen <span>· VM-20</span></small>Mängude <em>maailm</em></h1>
+          <p>Siin on neli lihtsat mängu, mida saab mängida ka paberil või sõbraga laua taga. Iga mängu juures selgitan lühidalt selle reegleid.</p>
           <a class="button" href="#mangud">Vaata mänge</a>
         </div>
-        <img class="cabinet" src="assets/arcade.png" width="384" height="262" alt="Roosa mänguautomaat helendava ekraaniga neoonvärvides maastikul">
+        <img class="notebook" src="assets/vihik.png" width="840" height="560" alt="Ruudulisele vihikulehele joonistatud trips-traps-trull ja kollane pliiats">
       </div>
     </section>
     <section class="wrap collection" id="mangud" aria-labelledby="valik">
-      <h2 id="valik">Mängude valik</h2>
+      <h2 id="valik">Neli mängu</h2>
       <div class="games">
         <article class="card">
-          <img class="scene" src="assets/invaders.png" width="320" height="176" alt="Tulnukate read tähistaeva taustal ja roheline kosmoselaev">
-          <div class="card-body">
-            <p class="genre">Tulistamismäng</p>
-            <h3><a href="space-invaders.html">Space Invaders</a></h3>
-            <p>Kosmoselaev kaitseb Maad ridade kaupa lähenevate tulnukate eest. Varjendid pakuvad kaitset, kuni lasud neist läbi murravad.</p>
+          <img class="card-pic" src="assets/trips.png" width="640" height="340" alt="Ristid ja ringid ruudulisel paberil">
+          <div class="card-text">
+            <p class="genre">Strateegiamäng</p>
+            <h3>Trips-traps-trull</h3>
+            <p>Pane oma rist või ring vabasse ruutu. Võidab see, kes saab kolm märki ühte ritta.</p>
+            <a class="text-link" href="trips-traps-trull.html">Vaata näidispartiid</a>
           </div>
         </article>
         <article class="card">
-          <img class="scene" src="assets/snake.png" width="320" height="176" alt="Roheline pikslimadu pöörab ruudustikul õuna poole">
-          <div class="card-body">
-            <p class="genre">Osavusmäng</p>
-            <h3>Snake</h3>
-            <p>Juhi madu toidupalani. Iga suutäis kasvatab saba ja muudab järgmise pöörde kitsal mänguväljal keerulisemaks.</p>
+          <img class="card-pic" src="assets/arv.png" width="640" height="340" alt="Kolm arvukaarti, millest keskmisel on küsimärk">
+          <div class="card-text">
+            <p class="genre">Arvamismäng</p>
+            <h3>Arva arv ära</h3>
+            <p>Arvuti valib arvu ühest kümneni. Pärast iga pakkumist saad vihje, kas õige arv on suurem või väiksem.</p>
           </div>
         </article>
         <article class="card">
-          <img class="scene" src="assets/breakout.png" width="320" height="176" alt="Pall põrkab aluselt värviliste telliste poole">
-          <div class="card-body">
-            <p class="genre">Arkaadmäng</p>
-            <h3>Breakout</h3>
-            <p>Põrgata pall liikuva alusega vastu värvilist tellisseina. Üks hästi sihitud löök võib viia palli terve rea taha.</p>
+          <img class="card-pic" src="assets/kivi.png" width="640" height="340" alt="Kivi, paberileht ja käärid kolme roosa mängunupu peal">
+          <div class="card-text">
+            <p class="genre">Valikumäng</p>
+            <h3>Kivi, paber, käärid</h3>
+            <p>Mõlemad mängijad näitavad korraga üht käemärki. Kivi võidab käärid, käärid paberi ja paber kivi.</p>
           </div>
         </article>
         <article class="card">
-          <img class="scene" src="assets/pong.png" width="320" height="176" alt="Kaks reketit ja pall lilla mänguväljaku keskjoone juures">
-          <div class="card-body">
-            <p class="genre">Spordimäng</p>
-            <h3>Pong</h3>
-            <p>Kaks reketit, üks pall. Liiguta reketit üles ja alla, et pall tagasi lüüa ning vastase väljakupoolel punkt teenida.</p>
+          <img class="card-pic" src="assets/paar.png" width="640" height="340" alt="Neli kaarti, millest kahel on ühesugune kirsside pilt">
+          <div class="card-text">
+            <p class="genre">Mälumäng</p>
+            <h3>Leia paar</h3>
+            <p>Keera kaks kaarti ümber. Kui pildid on erinevad, jäta nende kohad meelde ja proovi järgmisel käigul uuesti.</p>
           </div>
         </article>
       </div>
     </section>
   </main>
-  <footer><div class="wrap foot"><span>Mängude maailm</span><span>Stefan Rütkinen · VM-20</span></div></footer>
+  <footer>
+    <div class="wrap foot"><span>Mängude maailm</span><span>Stefan Rütkinen · VM-20</span></div>
+  </footer>
 </body>
 </html>
