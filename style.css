@@ -80,3 +80,21 @@ footer { border-top: 1px solid var(--line); }
 @media (min-width: 68rem) {
   .games { grid-template-columns: repeat(4, 1fr); }
 }
+
+.back { display: inline-block; margin-bottom: 2rem; text-underline-offset: .2em; }
+.detail h1 { font-size: clamp(2.4rem, 7vw, 5rem); margin-block: .45rem .8rem; }
+.intro { max-width: 39rem; font-size: 1.15rem; }
+.detail-grid { display: grid; align-items: start; gap: 2rem; margin-top: 2.2rem; }
+.detail-grid h2 { font-size: 1.8rem; }
+ol { padding-left: 1.5rem; }
+li { padding-left: .3rem; margin-bottom: .65rem; }
+li::marker { color: var(--blue); font-weight: bold; }
+figure { margin: 0; border: 1px solid var(--ink); border-radius: .7rem; overflow: hidden; background: #e6edfa; }
+.board { width: min(12rem, 88%); aspect-ratio: 1; margin: 1.5rem auto; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(3, 1fr); gap: 2px; background: #53638a; }
+.board span { display: grid; place-items: center; background: #e6edfa; color: var(--blue); font: bold 2.8rem/1 Arial, sans-serif; }
+.board .win { background: #f9ded0; color: #983d2c; }
+figcaption { border-top: 1px solid var(--ink); padding: 1rem 1.25rem; background: #fffefa; }
+figcaption strong { display: block; margin-bottom: .35rem; }
+@media (min-width: 42rem) {
+  .detail-grid { grid-template-columns: 1fr 1fr; gap: 3rem; }
+}
